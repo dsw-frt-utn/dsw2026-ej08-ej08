@@ -26,7 +26,7 @@ namespace Dsw2026Ej8
 
         public void setDescription() {
             Console.WriteLine("Introducza la nueva descripción del producto: ");
-            _description = Console.ReadLine();
+            _description = Console.ReadLine(); //error, el producto original se modifica junto la copia
         }
 
         public String getTotalDescription(){
