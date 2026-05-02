@@ -4,7 +4,8 @@ using System.Text;
 
 namespace Dsw2026Ej8
 {
-    internal class ProductHelperFormatearPrecio
+    public partial class ProductHelper
     {
+        public string FormatearPrecio(decimal price) => price.ToString("C");
     }
 }
