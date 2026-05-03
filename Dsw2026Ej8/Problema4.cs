@@ -7,7 +7,8 @@ namespace Dsw2026Ej8
     public class Problema4
     {
         public double CalcularPromedio(int? nota1, int? nota2, int? nota3){
-            int suma = 0, cantidad = 0;
+            int suma = 0;
+            int cantidad = 0;
             int?[] notas = { nota1, nota2, nota3 };
 
             foreach (var n in notas)
@@ -19,7 +20,7 @@ namespace Dsw2026Ej8
                 }
             }
 
-            return cantidad > 0 ? (double)suma / cantidad : 0;
+            return (cantidad > 0)? suma / cantidad : 0;
         }
     }
 }
