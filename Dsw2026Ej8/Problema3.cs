@@ -6,14 +6,15 @@ namespace Dsw2026Ej8
 {
     public class Problema3
     {
-        public String CompararCopias(decimal originalValue, Product product){
-            decimal copyValue = originalValue;
-            copyValue++;
+        public string CompararCopias(decimal originalValue, Product product)
+        {
+            decimal copiaValor = originalValue;
+            copiaValor++;
 
-            Product copyProduct = product;
-            copyProduct.setDescription();
+            Product copiaProducto = product;
+            copiaProducto.SetDescription("Modificado");
 
-            return $"{originalValue} - {copyValue} - {product.GetDescription()}";
+            return $"${originalValue} - ${copiaValor} - {product.GetDescription()}";
         }
     }
 }

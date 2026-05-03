@@ -8,9 +8,9 @@ namespace Dsw2026Ej8
     {
         public decimal Amount { get; set; }
 
-        /*public Sale(decimal amount){
+        public Sale(decimal amount){
             Amount = amount;
-        }*/
+        }
 
         public virtual decimal CalculateTotal() => Amount;
     }

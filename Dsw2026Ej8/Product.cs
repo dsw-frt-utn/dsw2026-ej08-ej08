@@ -24,13 +24,10 @@ namespace Dsw2026Ej8
         public String GetDescription() => _description;
         public decimal GetPrice() => _price;
 
-        public void setDescription() {
-            Console.WriteLine("Introducza la nueva descripción del producto: ");
-            _description = Console.ReadLine(); //error, el producto original se modifica junto la copia
-        }
+        public void SetDescription(string desc) => _description = desc;
 
         public String getTotalDescription(){
-            return $"Descripción del producto: {_code} - {_description} - {_price} - {_quantity}";
+            return $"Descripción del producto: \n\tCodigo: [{_code}]\n\tDescripcion: {_description}\n\tPrecio: ${_price}\n\tCantidad: {_quantity}";
         }
         
     }

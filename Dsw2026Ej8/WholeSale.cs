@@ -6,7 +6,9 @@ namespace Dsw2026Ej8
 {
     public class WholeSale : Sale
     {
-        public override decimal CalculateTotal(){
+        public WholeSale(decimal amount) : base(amount) { }
+        public override decimal CalculateTotal()
+        {
             return Amount * 0.9m;
         }
     }
