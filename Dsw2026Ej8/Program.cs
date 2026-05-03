@@ -1,10 +1,19 @@
-﻿namespace Dsw2026Ej8
+﻿namespace Ejercicio8;
+
+class Program
 {
-    internal class Program
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
+        
+    }
+    
+}
+public partial class ProductHelper
+{
+    public string ObtenerEtiquetaProducto(long code, string description, decimal price)
+    {
+        string formateoPrecio = FormateoPrecio(price);
+        return $"[{code}], {description}, {formateoPrecio}";
     }
 }
+
