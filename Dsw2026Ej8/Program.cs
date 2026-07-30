@@ -13,7 +13,7 @@ public partial class ProductHelper
     public string ObtenerEtiquetaProducto(long code, string description, decimal price)
     {
         string formateoPrecio = FormateoPrecio(price);
-        return $"[{code}], {description}, {formateoPrecio}";
+        return $"[{code}] {description} - {formateoPrecio}";
     }
 }
 

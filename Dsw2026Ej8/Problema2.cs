@@ -14,7 +14,7 @@ namespace Ejercicio8
             {
                 Code = productCode,
                 Description = productDescription,
-                quantity = quantity,
+                Quantity = quantity,
                 Total = total
             };
 
